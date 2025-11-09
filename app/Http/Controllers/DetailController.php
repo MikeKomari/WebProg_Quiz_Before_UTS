@@ -8,9 +8,9 @@ use Illuminate\Http\Request;
 
 class DetailController extends Controller
 {
-     public function showCategory($string)
+    public function showCategory($string)
     {
-        $category = Category::where('string', $string)->firstOrFail();
+      $category = Category::where('string', $string)->firstOrFail();
 
       $articles = Article::with('writer')
             ->where('category_id', $category->id)

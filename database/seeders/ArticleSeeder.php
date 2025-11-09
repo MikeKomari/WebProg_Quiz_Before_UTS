@@ -17,7 +17,7 @@ class ArticleSeeder extends Seeder
     {
         $faker = Faker::create();
 
-          $multimedia = Category::where('string', 'interactive-multimedia')->first();
+        $multimedia = Category::where('string', 'interactive-multimedia')->first();
         $software = Category::where('string', 'software-engineering')->first();
 
         $alice = Writer::where('name', 'Alice Bethoven')->first();
